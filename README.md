@@ -27,7 +27,19 @@ The first question downloads the embedding and reranker models.
 
     docker compose up -d
     # then set DATABASE_URL in .env (see .env.example)
+## Screenshots
 
+### Performance
+![Performance](screenshots/dashboard.png)
+
+### Risk detection
+![Risks](screenshots/risks.png)
+
+### Ask questions
+![Ask](screenshots/ask.png)
+
+### Company comparison
+![Compare](screenshots/compare.png)
 ## Limits
 
 - No OCR: scanned PDFs are rejected.
