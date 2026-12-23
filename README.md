@@ -30,16 +30,14 @@ The first question downloads the embedding and reranker models.
 ## Screenshots
 
 ### Performance
-![Performance](screenshots/dashboard.png)
+![Performance](screenshots/dashboard.PNG)
 
 ### Risk detection
-![Risks](screenshots/risks.png)
+![Risks](screenshots/risks.PNG)
 
-### Ask questions
-![Ask](screenshots/ask.png)
 
 ### Company comparison
-![Compare](screenshots/compare.png)
+![Compare](screenshots/compare.PNG)
 ## Limits
 
 - No OCR: scanned PDFs are rejected.
