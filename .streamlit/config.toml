@@ -1,0 +1,23 @@
+[server]
+address = "127.0.0.1"
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#3B82F6"
+backgroundColor = "#E8EDF5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+baseFontSize = 16
+
+[theme.sidebar]
+backgroundColor = "#0F1B33"
+secondaryBackgroundColor = "#1A2947"
+textColor = "#E2E8F0"
+borderColor = "#334155"
+primaryColor = "#3B82F6"
